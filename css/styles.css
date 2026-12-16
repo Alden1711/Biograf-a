@@ -30,6 +30,8 @@ header{
 h1{
     font-family: "Roboto", sans-serif;
     font-size: 42px;
+    text-shadow: 2px 3px 0 #e6ac65;
+    letter-spacing: 3px;
     color: var(--secundario);
 }
 
@@ -74,7 +76,6 @@ a:hover{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
     gap: 8px 36px;
     margin: 8px 0 0 20px;
 }
@@ -101,7 +102,10 @@ a:hover{
     border-radius: 15px;
     box-shadow: 0 10px 30px #702b3015;
     border-top: 5px solid var(--primario);
-    scroll-margin-top: 24px;
+}
+
+.parrafo h2{
+    text-transform: uppercase;
 }
 
 .parrafo:target{
@@ -121,8 +125,13 @@ img{
 
 .referencia{
     max-height: 280px;
-    margin: 16px 0;
+    margin: 16px 0 36px;
     border-radius: 10px;
+}
+
+.referencia:hover{
+    max-height: 300px;
+    margin: 16px 0;
 }
 
 #metas iframe{
@@ -173,7 +182,6 @@ td{
 
 .barra span{
     display: block;
-    overflow: hidden;
     background-color: #515d26;
     color: var(--blanco);
     text-align: center;
@@ -204,12 +212,17 @@ td{
 }
 
 @media (prefers-reduced-motion: no-preference){
-    .nav-enlace{
-        transition: color 0.5s ease;
+    .referencia{
+        transition: max-height 0.8s ease, margin 0.8s ease;
     }
 }
 
 @media (max-width: 960px){
+    .nav-bar ol{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
     #contenedor_principal{
         grid-template-columns: 1fr;
     }
