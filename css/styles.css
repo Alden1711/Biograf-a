@@ -1,0 +1,243 @@
+﻿:root{
+    --primario: #9a431f;
+    --secundario: #702b30;
+    --fondo: #fff6e6;
+    --texto: #422d23;
+    --blanco: #fffdf8;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    background-color: var(--fondo);
+    color: var(--texto);
+    margin: 24px 4%;
+    line-height: 1.6;
+}
+
+header{
+    background: #fae4bf url("../img/otono.png") right bottom / auto 100% no-repeat;
+    background-blend-mode: darken;
+    padding: 40px 5%;
+    border-radius: 15px;
+}
+
+h1{
+    font-family: "Roboto", sans-serif;
+    font-size: 42px;
+    color: var(--secundario);
+}
+
+h2{
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    color: var(--primario);
+}
+
+p{
+    margin: 12px 0;
+}
+
+a{
+    color: #515d26;
+}
+
+a:hover{
+    color: var(--primario);
+}
+
+.etiqueta{
+    font-weight: bold;
+    color: var(--secundario);
+}
+
+.nav-bar{
+    background: linear-gradient(135deg, var(--secundario), var(--primario));
+    color: var(--blanco);
+    padding: 15px 30px;
+    margin: 24px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #702b3020;
+}
+
+.nav-bar h2{
+    color: var(--blanco);
+    font-size: 20px;
+}
+
+.nav-bar ol{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 36px;
+    margin: 8px 0 0 20px;
+}
+
+.nav-enlace{
+    color: var(--blanco);
+    text-decoration: none;
+}
+
+.nav-enlace:hover{
+    color: #ffda89;
+    text-decoration: underline;
+}
+
+#contenedor_principal{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.parrafo{
+    background-color: var(--blanco);
+    padding: 26px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #702b3015;
+    border-top: 5px solid var(--primario);
+    scroll-margin-top: 24px;
+}
+
+.parrafo:target{
+    border-top: 5px solid #515d26;
+}
+
+.parrafo:target h2{
+    text-decoration: underline;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+    max-height: 100px;
+    margin: 0 0 12px;
+}
+
+.referencia{
+    max-height: 280px;
+    margin: 16px 0;
+    border-radius: 10px;
+}
+
+#metas iframe{
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 16px 0;
+    border-radius: 10px;
+}
+
+.metas{
+    margin-left: 22px;
+}
+
+.metas li{
+    padding: 10px 0;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    margin: 20px 0;
+}
+
+caption{
+    font-weight: bold;
+    padding: 8px;
+}
+
+thead{
+    background-color: var(--secundario);
+    color: var(--blanco);
+}
+
+th, td{
+    padding: 8px;
+}
+
+td{
+    width: 70%;
+}
+
+.barra{
+    background-color: #f1dfc3;
+    border-radius: 14px;
+}
+
+.barra span{
+    display: block;
+    overflow: hidden;
+    background-color: #515d26;
+    color: var(--blanco);
+    text-align: center;
+    font-size: 14px;
+    border-radius: 14px;
+}
+
+.python{
+    width: 60%;
+}
+
+.html{
+    width: 35%;
+}
+
+.javascript{
+    width: 15%;
+}
+
+.footer{
+    color: var(--texto);
+    background-color: #fae4bf;
+    text-align: center;
+    margin: 30px 0 0;
+    padding: 16px;
+    box-shadow: 0 10px 30px #702b3015;
+    border-top: 5px solid var(--secundario);
+}
+
+@media (prefers-reduced-motion: no-preference){
+    .nav-enlace{
+        transition: color 0.5s ease;
+    }
+}
+
+@media (max-width: 960px){
+    #contenedor_principal{
+        grid-template-columns: 1fr;
+    }
+
+    header{
+        background: #fae4bf url("../img/otono.png") right bottom / auto 100% no-repeat;
+    }
+
+    h1{
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 650px){
+    header{
+        padding: 24px 16px 210px;
+        background: #fae4bf url("../img/otono.png") right bottom / 210px auto no-repeat;
+    }
+
+    .nav-bar, .parrafo{
+        padding: 16px;
+    }
+
+    .nav-bar ol{
+        display: block;
+    }
+
+    th, td{
+        padding: 5px;
+    }
+}

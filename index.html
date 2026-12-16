@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+    </style>
+    <title>Mi biografía | Dilan</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header id="inicio">
+        <span class="etiqueta">Mi biografía</span>
+        <h1>¡Hola, soy Dilan!</h1>
+        <p>Estudiante de Desarrollo de Software<br>Primer semestre</p>
+    </header>
+
+    <nav class="nav-bar" aria-labelledby="indice">
+        <h2 id="indice">Tabla de contenidos</h2>
+        <ol>
+            <li><a class="nav-enlace" href="#presentacion">Presentación personal</a></li>
+            <li><a class="nav-enlace" href="#pasatiempos">Mis pasatiempos</a></li>
+            <li><a class="nav-enlace" href="#programacion">Mi interés por la programación</a></li>
+            <li><a class="nav-enlace" href="#metas">Mis metas a futuro</a></li>
+        </ol>
+    </nav>
+
+    <main id="contenedor_principal">
+        <section class="parrafo" id="presentacion">
+            <h2>Presentación personal</h2>
+            <p>Me llamo Dilan y estoy en el primer semestre de Desarrollo de Software.
+                Apenas estoy empezando la carrera y una de las cosas que más disfruto
+                es poner en práctica lo que aprendo en clase.</p>
+            <img class="referencia" src="img/Cat.jpg" alt="Un gato" title="Imagen de referencia">
+            <a href="#inicio">Volver al inicio ↑</a>
+        </section>
+
+        <section class="parrafo" id="pasatiempos">
+            <h2>Mis pasatiempos</h2>
+            <p>Desde pequeño me han gustado los videojuegos. Todavía me divierte jugar,
+                aunque ahora también disfruto mucho de la lectura. Hay días en los que
+                prefiero pasar mi tiempo libre con un buen libro.</p>
+            <img class="referencia" src="img/Libros.jpg" alt="Libros" title="Imagen de referencia">
+            <a href="#inicio">Volver al inicio ↑</a>
+        </section>
+
+        <section class="parrafo" id="programacion">
+            <h2>Mi interés por la programación</h2>
+            <p>Me entretiene escribir código y revisar cómo funciona. Cuando algo sale
+                mal, me gusta leer lo que escribí, buscar el error y hacer cambios.
+                Me da mucha satisfacción volver a probar el programa y ver que ya
+                funciona como esperaba.</p>
+            <table>
+                <caption>Mi progreso en programación</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Lenguaje</th>
+                        <th scope="col">Progreso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Python 60%</th>
+                        <td><div class="barra"><span class="python">&nbsp;</span></div></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">HTML 35%</th>
+                        <td><div class="barra"><span class="html">&nbsp;</span></div></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">JavaScript 15%</th>
+                        <td><div class="barra"><span class="javascript">&nbsp;</span></div></td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="#inicio">Volver al inicio ↑</a>
+        </section>
+
+        <section class="parrafo" id="metas">
+            <h2>Mis metas a futuro</h2>
+            <p>Quiero seguir estudiando después de terminar la carrera. Tengo dos metas en mente.</p>
+            <ol class="metas">
+                <li><strong>Primero</strong><br>Graduarme en Desarrollo de Software.</li>
+                <li><strong>Más adelante</strong><br>Obtener una maestría.</li>
+            </ol>
+            <iframe src="https://www.youtube.com/embed/c0OcAJeeG_8"
+                title="Video de YouTube sobre mis metas a futuro"
+                loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            <a href="#inicio">Volver al inicio ↑</a>
+        </section>
+    </main>
+
+    <footer class="footer">Autor: Alden Dilan Pozo Tapia</footer>
+</body>
+</html>
